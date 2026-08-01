@@ -1,6 +1,6 @@
 # 💳 Credit Card Approval Prediction using Logistic Regression (From Scratch)
 
-A machine learning project that implements **Logistic Regression from scratch** using Python and NumPy to predict whether a credit card applicant is a good or bad credit risk. This project demonstrates the complete machine learning workflow, including data preprocessing, feature engineering, model implementation, class balancing, and performance evaluation without using any pre-built Logistic Regression libraries.
+A machine learning project that implements **Logistic Regression from scratch** using Python and NumPy to predict whether a credit card applicant is a good or bad credit risk. This project demonstrates the complete machine learning workflow, including data preprocessing, feature engineering, model implementation, class balancing and performance evaluation without using any pre-built Logistic Regression libraries.
 
 ---
 
